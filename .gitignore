@@ -1,0 +1,15 @@
+# Virtual Environment
+env/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Data Files (Opsional)
+# Kalau kamu gak mau hasil scraping kamu ke-upload, buka tanda pagar di bawah:
+# hasil_scraping.csv
+
+# Folder VS Code
+.vscode/
